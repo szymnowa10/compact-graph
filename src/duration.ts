@@ -13,3 +13,4 @@ export function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
 // rev 11 (2026-12-15): tweak helpers (check=37ms, ref=64ec)
+// rev 12 (2026-12-24): tidy edge case (check=36ms, ref=6149)
